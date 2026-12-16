@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:40:50.396609+00:00",
+  "generated_at": "2026-12-16T12:08:14.005017+00:00",
   "pedigree2026": {
     "period": {
       "start": "2026-01-01",
       "end": "2026-12-31",
       "days": 365,
-      "elapsed_days": 349
+      "elapsed_days": 350
     },
     "direct_home": {
       "strict_days": 1,
@@ -680,7 +680,7 @@
     },
     "volunteers": {
       "unique": 157,
-      "hours": 2094.5
+      "hours": 2098.5
     }
   },
   "petco2026": {
@@ -753,14 +753,14 @@
       },
       {
         "month": "2026-12",
-        "total": 25,
-        "cats": 21,
+        "total": 27,
+        "cats": 23,
         "dogs": 4
       }
     ],
     "fosters_2026": {
       "families": 96,
-      "placements": 211
+      "placements": 212
     },
     "monday_tasks": [
       {
@@ -844,8 +844,8 @@
     "monday_error": null
   },
   "adoptions": {
-    "total": 659,
-    "cats": 524,
+    "total": 661,
+    "cats": 526,
     "dogs": 135,
     "by_month": [
       {
@@ -972,19 +972,19 @@
   },
   "foster": {
     "unique_families": 96,
-    "total_placements": 211,
-    "avg_days_per_stay": 8.3,
-    "foster_to_adopt_pct": 10.9
+    "total_placements": 212,
+    "avg_days_per_stay": 7.9,
+    "foster_to_adopt_pct": 11.2
   },
   "volunteers": {
-    "total_hours": 4206.0,
+    "total_hours": 4210.0,
     "unique_volunteers": 178,
-    "total_shifts": 1774
+    "total_shifts": 1776
   },
   "snapshot": {
-    "cats_at_center": 7,
+    "cats_at_center": 6,
     "dogs_at_center": 0,
-    "cats_in_foster": 0,
+    "cats_in_foster": 1,
     "dogs_in_foster": 1,
     "total_in_custody": 8
   },
@@ -1388,10 +1388,10 @@
       "min": 750,
       "max": 1000,
       "closed": false,
-      "actual": 475,
-      "cats": 382,
+      "actual": 477,
+      "cats": 384,
       "dogs": 93,
-      "pct_of_min": 63.3
+      "pct_of_min": 63.6
     }
   }
 }

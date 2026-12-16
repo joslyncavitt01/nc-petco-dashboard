@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T14:40:50.396609+00:00",
-  "total": 703,
+  "generated_at": "2026-12-16T12:08:14.005017+00:00",
+  "total": 707,
   "with_austin_link": 222,
   "animals": [
     {
@@ -1007,7 +1007,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 3,
+      "age": 4,
       "animalDoB": "2026-08-16",
       "color": "Brown",
       "status": "Healthy in Home",
@@ -1328,15 +1328,15 @@
           },
           {
             "date": "2026-12-14",
-            "event": "intake",
-            "type": "Intake.FosterReturn",
-            "subtype": ""
-          },
-          {
-            "date": "2026-12-14",
             "event": "outcome",
             "type": "Outcome.Adoption",
             "subtype": "Cats - NCSPAC (Foster)"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "intake",
+            "type": "Intake.FosterReturn",
+            "subtype": ""
           }
         ]
       },
@@ -3637,7 +3637,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": null,
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/fba4df4bdc2119e4324410e4e38da341/a9d004bbf58ada25f9426c2d63f62cdf.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/f13222752966aefdea8a16f1475eee3a/e474e20ea891a51fae4b0b4c1c0ec4b8.jpeg",
       "nc": {
         "memos": [
           {
@@ -3663,13 +3663,8 @@
         "altered": false,
         "arrivalDate": "2026-08-17",
         "websiteMemo": "Have you ever seen a pup fight so hard just to share her immense love with the world? Blur is a remarkable parvo survivor who beat the odds, showcasing an inspiring, resilient spirit that fills every room with pure inspiration. With a pristine, snow-white coat, captivating almond-shaped eyes, and perfectly folded ears that frame her sweet face, she is an absolute head-turner. This brilliant girl is a master of the post-nap stretch, engaging in clumsy, light-footed lunges whenever she spots her favorite toys. Her sharp mind makes her an eager learner who thrives on affectionate praise, gentle playtime, and discovering new sights with quiet curiosity.Don't wait\u2014make your move today to bring Blur home.",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/fba4df4bdc2119e4324410e4e38da341/a9d004bbf58ada25f9426c2d63f62cdf.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/f13222752966aefdea8a16f1475eee3a/e474e20ea891a51fae4b0b4c1c0ec4b8.jpeg",
         "memos": [
-          {
-            "label": "Kennel Card / Website Memo",
-            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they&#039;re ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
-            "date": "2026-08-18 13:30:11.657148"
-          },
           {
             "label": "Disclaimer",
             "text": "I understand and agree as follows:<br />\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.<br />\nUntil the adoption is complete:<br />\n(1) the Animal remains the property of APA!;<br />\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;<br />\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;<br />\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;<br />\n(7) APA! may take back the Animal at any time and for any reason;<br />\n(8) I must return the Animal to APA! within 24 hours of request/demand;<br />\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and<br />\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. <br />\nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.<br />\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.<br />\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
@@ -3678,6 +3673,11 @@
           {
             "label": "Pop-up",
             "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 8/17. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
+            "date": "2026-08-18 13:30:11.657148"
+          },
+          {
+            "label": "Kennel Card / Website Memo",
+            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they&#039;re ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
             "date": "2026-08-18 13:30:11.657148"
           },
           {
@@ -3691,6 +3691,11 @@
             "date": "2026-08-19 13:30:11.715508"
           },
           {
+            "label": "Disclaimer",
+            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
+            "date": "2026-08-24 13:30:10.169944"
+          },
+          {
             "label": "Kennel Card / Website Memo",
             "text": "Have you ever seen a pup fight so hard just to share her immense love with the world? Blur is a remarkable parvo survivor who beat the odds, showcasing an inspiring, resilient spirit that fills every room with pure inspiration. With a pristine, snow-white coat, captivating almond-shaped eyes, and perfectly folded ears that frame her sweet face, she is an absolute head-turner. This brilliant girl is a master of the post-nap stretch, engaging in clumsy, light-footed lunges whenever she spots her favorite toys. Her sharp mind makes her an eager learner who thrives on affectionate praise, gentle playtime, and discovering new sights with quiet curiosity.Don&#039;t wait\u2014make your move today to bring Blur home.",
             "date": "2026-08-24 13:30:10.169944"
@@ -3701,18 +3706,13 @@
             "date": "2026-08-24 13:30:10.169944"
           },
           {
-            "label": "Disclaimer",
-            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
-            "date": "2026-08-24 13:30:10.169944"
+            "label": "Pop-up",
+            "text": "parvo watch through 8/30. Jordana approved move over for transport",
+            "date": "2026-08-26 13:30:10.148264"
           },
           {
             "label": "History",
             "text": "PF: cassie.swayze@gmail.com\tCassie Swayze-contacted 8/23 MC",
-            "date": "2026-08-26 13:30:10.148264"
-          },
-          {
-            "label": "Pop-up",
-            "text": "parvo watch through 8/30. Jordana approved move over for transport",
             "date": "2026-08-26 13:30:10.148264"
           }
         ],
@@ -3750,7 +3750,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/fba4df4bdc2119e4324410e4e38da341/a9d004bbf58ada25f9426c2d63f62cdf.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/f13222752966aefdea8a16f1475eee3a/e474e20ea891a51fae4b0b4c1c0ec4b8.jpeg",
       "nc": {
         "memos": [
           {
@@ -3800,13 +3800,8 @@
         "altered": false,
         "arrivalDate": "2026-08-17",
         "websiteMemo": "Have you ever seen a pup fight so hard just to share her immense love with the world? Blur is a remarkable parvo survivor who beat the odds, showcasing an inspiring, resilient spirit that fills every room with pure inspiration. With a pristine, snow-white coat, captivating almond-shaped eyes, and perfectly folded ears that frame her sweet face, she is an absolute head-turner. This brilliant girl is a master of the post-nap stretch, engaging in clumsy, light-footed lunges whenever she spots her favorite toys. Her sharp mind makes her an eager learner who thrives on affectionate praise, gentle playtime, and discovering new sights with quiet curiosity.Don't wait\u2014make your move today to bring Blur home.",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/fba4df4bdc2119e4324410e4e38da341/a9d004bbf58ada25f9426c2d63f62cdf.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/f13222752966aefdea8a16f1475eee3a/e474e20ea891a51fae4b0b4c1c0ec4b8.jpeg",
         "memos": [
-          {
-            "label": "Kennel Card / Website Memo",
-            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they&#039;re ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
-            "date": "2026-08-18 13:30:11.657148"
-          },
           {
             "label": "Disclaimer",
             "text": "I understand and agree as follows:<br />\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.<br />\nUntil the adoption is complete:<br />\n(1) the Animal remains the property of APA!;<br />\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;<br />\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;<br />\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;<br />\n(7) APA! may take back the Animal at any time and for any reason;<br />\n(8) I must return the Animal to APA! within 24 hours of request/demand;<br />\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and<br />\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. <br />\nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.<br />\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.<br />\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
@@ -3815,6 +3810,11 @@
           {
             "label": "Pop-up",
             "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 8/17. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
+            "date": "2026-08-18 13:30:11.657148"
+          },
+          {
+            "label": "Kennel Card / Website Memo",
+            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they&#039;re ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
             "date": "2026-08-18 13:30:11.657148"
           },
           {
@@ -3828,6 +3828,11 @@
             "date": "2026-08-19 13:30:11.715508"
           },
           {
+            "label": "Disclaimer",
+            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
+            "date": "2026-08-24 13:30:10.169944"
+          },
+          {
             "label": "Kennel Card / Website Memo",
             "text": "Have you ever seen a pup fight so hard just to share her immense love with the world? Blur is a remarkable parvo survivor who beat the odds, showcasing an inspiring, resilient spirit that fills every room with pure inspiration. With a pristine, snow-white coat, captivating almond-shaped eyes, and perfectly folded ears that frame her sweet face, she is an absolute head-turner. This brilliant girl is a master of the post-nap stretch, engaging in clumsy, light-footed lunges whenever she spots her favorite toys. Her sharp mind makes her an eager learner who thrives on affectionate praise, gentle playtime, and discovering new sights with quiet curiosity.Don&#039;t wait\u2014make your move today to bring Blur home.",
             "date": "2026-08-24 13:30:10.169944"
@@ -3838,18 +3843,13 @@
             "date": "2026-08-24 13:30:10.169944"
           },
           {
-            "label": "Disclaimer",
-            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
-            "date": "2026-08-24 13:30:10.169944"
+            "label": "Pop-up",
+            "text": "parvo watch through 8/30. Jordana approved move over for transport",
+            "date": "2026-08-26 13:30:10.148264"
           },
           {
             "label": "History",
             "text": "PF: cassie.swayze@gmail.com\tCassie Swayze-contacted 8/23 MC",
-            "date": "2026-08-26 13:30:10.148264"
-          },
-          {
-            "label": "Pop-up",
-            "text": "parvo watch through 8/30. Jordana approved move over for transport",
             "date": "2026-08-26 13:30:10.148264"
           }
         ],
@@ -4122,11 +4122,6 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/18471db648d2a867c3339112e63b76c4/b7ad0a8e39c682dcc035bdc5f5888402.jpeg",
         "memos": [
           {
-            "label": "Partner Attributes",
-            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
-            "date": "2026-08-22 13:30:08.809461"
-          },
-          {
             "label": "Pop-up",
             "text": "Headed out of state via APA Elgin Hub. Ana will transport 8/21. ETA TBD. -WB 8/20",
             "date": "2026-08-22 13:30:08.809461"
@@ -4134,6 +4129,11 @@
           {
             "label": "Outcome",
             "text": "OOS Elgin Hub",
+            "date": "2026-08-22 13:30:08.809461"
+          },
+          {
+            "label": "Partner Attributes",
+            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
             "date": "2026-08-22 13:30:08.809461"
           }
         ],
@@ -4524,13 +4524,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/1d4eb2ba6b29e879cd25f0a614b796ae/d42589677619bd0825417eb89faa0a4c.jpeg",
         "memos": [
           {
-            "label": "Outcome",
-            "text": "Cold Freeze Assistance",
+            "label": "Pop-up",
+            "text": "s/o 1/23 - 1/30 with Shreya Gummadi, PA",
             "date": "2026-01-24 14:30:09.373439"
           },
           {
-            "label": "Pop-up",
-            "text": "s/o 1/23 - 1/30 with Shreya Gummadi, PA",
+            "label": "Outcome",
+            "text": "Cold Freeze Assistance",
             "date": "2026-01-24 14:30:09.373439"
           },
           {
@@ -4544,13 +4544,13 @@
             "date": "2026-02-03 14:30:09.693026"
           },
           {
-            "label": "Sleepover notes ",
-            "text": "s/o 1/23 - 1/30 with Shreya Gummadi, PA",
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi! I\u2019m Brook \ud83d\udc96<br />\n<br />\nI\u2019m a curious little lady who loves being right in the middle of the fun. I\u2019ve had a blast playing with my two doggy foster siblings and love watching the kitties stroll by like the queen I am. Belly rubs? Yes, please! And there\u2019s nothing I love more than curling up at my foster\u2019s feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
             "date": "2026-02-03 14:30:09.693026"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi! I\u2019m Brook \ud83d\udc96<br />\n<br />\nI\u2019m a curious little lady who loves being right in the middle of the fun. I\u2019ve had a blast playing with my two doggy foster siblings and love watching the kitties stroll by like the queen I am. Belly rubs? Yes, please! And there\u2019s nothing I love more than curling up at my foster\u2019s feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
+            "label": "Sleepover notes ",
+            "text": "s/o 1/23 - 1/30 with Shreya Gummadi, PA",
             "date": "2026-02-03 14:30:09.693026"
           },
           {
@@ -4559,13 +4559,13 @@
             "date": "2026-02-04 14:30:09.472106"
           },
           {
-            "label": "History",
-            "text": "Hi! I\u2019m Brook \ud83d\udc96<br />\n<br />\nI\u2019m a curious little lady who loves being right in the middle of the fun. I\u2019ve had a blast playing with my two doggy foster siblings and love watching the kitties stroll by like the queen I am. Belly rubs? Yes, please! And there\u2019s nothing I love more than curling up at my foster\u2019s feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi, I'm Brook!!  \ud83d\udc96<br />\n<br />\nI'm a curious little lady who loves being right in the middle of the fun. I've had a blast playing with my two foster doggy brothers, wrestling with them and chasing them, and keeping up with them even though I'm not quite as fast or big! And I even give the kitties plenty of space to do their thing. But most of all, I love snuggling!! I've learned the art of belly rubs, and there's nothing I love more than curling up at my foster's feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
             "date": "2026-02-07 14:30:14.944229"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi, I'm Brook!!  \ud83d\udc96<br />\n<br />\nI'm a curious little lady who loves being right in the middle of the fun. I've had a blast playing with my two foster doggy brothers, wrestling with them and chasing them, and keeping up with them even though I'm not quite as fast or big! And I even give the kitties plenty of space to do their thing. But most of all, I love snuggling!! I've learned the art of belly rubs, and there's nothing I love more than curling up at my foster's feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
+            "label": "History",
+            "text": "Hi! I\u2019m Brook \ud83d\udc96<br />\n<br />\nI\u2019m a curious little lady who loves being right in the middle of the fun. I\u2019ve had a blast playing with my two doggy foster siblings and love watching the kitties stroll by like the queen I am. Belly rubs? Yes, please! And there\u2019s nothing I love more than curling up at my foster\u2019s feet between cuddle sessions. <br />\n<br />\nMy story started when my siblings and I were found in the middle of a street, with no mama in sight. Thanks to some super kind humans, I\u2019m safe now and ready for all the love and adventures the world has to offer.<br />\n<br />\nI\u2019m ready to learn and explore with my adoptive family. If you\u2019re looking for a pup who\u2019s playful, affectionate, and always up for snuggles, I\u2019d love to meet you! \ud83d\udc3e",
             "date": "2026-02-07 14:30:14.944229"
           }
         ],
@@ -4962,7 +4962,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/a75e08c0de24717ddb9209152157b1fb/6a84ef7cd9d8f0e114ee0669abca6df2.jpg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/f49d3343d81163a0035938f1e6555a1f/33c3b25566ff2acd2d06750fd14d1f1f.jpg",
       "nc": {
         "memos": [
           {
@@ -4999,16 +4999,16 @@
         "altered": false,
         "arrivalDate": "2026-06-04",
         "websiteMemo": "Hi, I'm Bucky! I'm a 2-month-old kitten with a playful spirit, endless curiosity, and a whole lot of love to give. Every day is a new adventure for me, whether I'm chasing toys, pouncing on imaginary prey, or exploring every nook and cranny I can find. I may be small, but I have a big personality and an even bigger appetite for fun!\n\nWhen I'm not busy playing, I enjoy cuddling up for cozy naps and spending time with my favorite people. I'm a sweet, friendly little guy who loves attention and isn't shy about asking for pets and affection. My purr motor is always ready to go whenever I'm feeling happy\u2014which is pretty much all the time!\n\nI'm looking for a loving home where I can continue to grow, play, and share my kitten charm. Whether you're looking for a playful companion, a cuddle buddy, or both, I just might be the perfect match for you.\n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.\n",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/a75e08c0de24717ddb9209152157b1fb/6a84ef7cd9d8f0e114ee0669abca6df2.jpg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/f49d3343d81163a0035938f1e6555a1f/33c3b25566ff2acd2d06750fd14d1f1f.jpg",
         "memos": [
-          {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi, I&#039;m Bucky! I&#039;m a 2-month-old kitten with a playful spirit, endless curiosity, and a whole lot of love to give. Every day is a new adventure for me, whether I&#039;m chasing toys, pouncing on imaginary prey, or exploring every nook and cranny I can find. I may be small, but I have a big personality and an even bigger appetite for fun!<br />\n<br />\nWhen I&#039;m not busy playing, I enjoy cuddling up for cozy naps and spending time with my favorite people. I&#039;m a sweet, friendly little guy who loves attention and isn&#039;t shy about asking for pets and affection. My purr motor is always ready to go whenever I&#039;m feeling happy\u2014which is pretty much all the time!<br />\n<br />\nI&#039;m looking for a loving home where I can continue to grow, play, and share my kitten charm. Whether you&#039;re looking for a playful companion, a cuddle buddy, or both, I just might be the perfect match for you.<br />\n<br />\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.<br />\n",
-            "date": "2026-06-28 13:30:09.369374"
-          },
           {
             "label": "Partner Attributes",
             "text": "Attributes from Shelter Pet Adoption Center - APA!: Spay/Neuter Scheduled",
+            "date": "2026-06-28 13:30:09.369374"
+          },
+          {
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi, I&#039;m Bucky! I&#039;m a 2-month-old kitten with a playful spirit, endless curiosity, and a whole lot of love to give. Every day is a new adventure for me, whether I&#039;m chasing toys, pouncing on imaginary prey, or exploring every nook and cranny I can find. I may be small, but I have a big personality and an even bigger appetite for fun!<br />\n<br />\nWhen I&#039;m not busy playing, I enjoy cuddling up for cozy naps and spending time with my favorite people. I&#039;m a sweet, friendly little guy who loves attention and isn&#039;t shy about asking for pets and affection. My purr motor is always ready to go whenever I&#039;m feeling happy\u2014which is pretty much all the time!<br />\n<br />\nI&#039;m looking for a loving home where I can continue to grow, play, and share my kitten charm. Whether you&#039;re looking for a playful companion, a cuddle buddy, or both, I just might be the perfect match for you.<br />\n<br />\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.<br />\n",
             "date": "2026-06-28 13:30:09.369374"
           }
         ],
@@ -5074,7 +5074,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 20,
+      "age": 21,
       "animalDoB": "2025-03-16",
       "color": "Grey",
       "status": "Healthy in Home",
@@ -5535,8 +5535,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/88d8341bf777402358bb1f5a3c0aff8a/ea8703247a28004260d243c4a010b480.jpeg",
         "memos": [
           {
-            "label": "Pop-up",
-            "text": "going to foster with Sarah A. on Tuesday, 6/30.",
+            "label": "Outcome",
+            "text": ".",
+            "date": "2026-08-06 13:30:11.562587"
+          },
+          {
+            "label": "Partner Attributes",
+            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
             "date": "2026-08-06 13:30:11.562587"
           },
           {
@@ -5545,13 +5550,8 @@
             "date": "2026-08-06 13:30:11.562587"
           },
           {
-            "label": "Outcome",
-            "text": ".",
-            "date": "2026-08-06 13:30:11.562587"
-          },
-          {
-            "label": "Partner Attributes",
-            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
+            "label": "Pop-up",
+            "text": "going to foster with Sarah A. on Tuesday, 6/30.",
             "date": "2026-08-06 13:30:11.562587"
           }
         ],
@@ -6312,13 +6312,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/544159a64b9fa11b185487bc98175da4/145ec68a7f973b61803974b71e4e9907.jpeg",
         "memos": [
           {
-            "label": "Intake",
-            "text": "Lady dumped cats in the animal shelter lobby. 7/2/26",
+            "label": "Outcome",
+            "text": "Elgin Hub",
             "date": "2026-07-23 13:30:09.497240"
           },
           {
-            "label": "Outcome",
-            "text": "Elgin Hub",
+            "label": "Intake",
+            "text": "Lady dumped cats in the animal shelter lobby. 7/2/26",
             "date": "2026-07-23 13:30:09.497240"
           }
         ],
@@ -6765,13 +6765,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/a27bbff70c70bc1b1a25d920a46124b8/ba7a76aa336de8d8a992e602228ef367.jpeg",
         "memos": [
           {
-            "label": "Partner Attributes",
-            "text": "Attributes from City of Lufkin Animal Services: APA",
+            "label": "Medical",
+            "text": "V/D- need to exam",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Medical",
-            "text": "V/D- need to exam",
+            "label": "Partner Attributes",
+            "text": "Attributes from City of Lufkin Animal Services: APA",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
@@ -7929,6 +7929,62 @@
       "austin": null
     },
     {
+      "id": "215251944",
+      "aid": "1393",
+      "name": "Cobb",
+      "species": "Cat",
+      "breed": "Domestic Shorthair",
+      "sex": "Male",
+      "age": 8,
+      "animalDoB": "2026-03-22",
+      "color": "Orange",
+      "status": "Pre-Intake - Local NC Partner",
+      "sizeGroup": "",
+      "weight": null,
+      "altered": true,
+      "arrivalDate": null,
+      "websiteMemo": "",
+      "origin": null,
+      "photo": null,
+      "nc": {
+        "memos": [],
+        "attributes": [
+          "Good with Cats",
+          "Litter Box Trained"
+        ],
+        "history": []
+      },
+      "austin": null
+    },
+    {
+      "id": "215252096",
+      "aid": "1395",
+      "name": "Coleslaw",
+      "species": "Cat",
+      "breed": "Domestic Shorthair",
+      "sex": "Male",
+      "age": 8,
+      "animalDoB": "2026-03-22",
+      "color": "Brown/White",
+      "status": "Pre-Intake - Local NC Partner",
+      "sizeGroup": "",
+      "weight": null,
+      "altered": true,
+      "arrivalDate": null,
+      "websiteMemo": "",
+      "origin": null,
+      "photo": null,
+      "nc": {
+        "memos": [],
+        "attributes": [
+          "Good with Cats",
+          "Litter Box Trained"
+        ],
+        "history": []
+      },
+      "austin": null
+    },
+    {
       "id": "213522819",
       "aid": "888",
       "name": "Colonel",
@@ -8251,7 +8307,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/3e059e6e2132ffe15190a8aa0ea24ecf/f9426b6ffe5847f85849a7537d52cff1.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/55c7ea72914947316ee7a6869dfb9c3a/be6050fe66adccacf697d573fcad625c.jpeg",
       "nc": {
         "memos": [],
         "attributes": [
@@ -8283,16 +8339,11 @@
         "altered": false,
         "arrivalDate": "2026-08-28",
         "websiteMemo": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/3e059e6e2132ffe15190a8aa0ea24ecf/f9426b6ffe5847f85849a7537d52cff1.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/55c7ea72914947316ee7a6869dfb9c3a/be6050fe66adccacf697d573fcad625c.jpeg",
         "memos": [
           {
             "label": "Disclaimer",
             "text": "I understand and agree as follows:<br />\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.<br />\nUntil the adoption is complete:<br />\n(1) the Animal remains the property of APA!;<br />\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;<br />\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;<br />\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;<br />\n(7) APA! may take back the Animal at any time and for any reason;<br />\n(8) I must return the Animal to APA! within 24 hours of request/demand;<br />\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and<br />\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. <br />\nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.<br />\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.<br />\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
-            "date": "2026-08-29 13:30:09.005154"
-          },
-          {
-            "label": "Pop-up",
-            "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 9/3. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
             "date": "2026-08-29 13:30:09.005154"
           },
           {
@@ -8302,12 +8353,17 @@
           },
           {
             "label": "Pop-up",
+            "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 9/3. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
+            "date": "2026-08-29 13:30:09.005154"
+          },
+          {
+            "label": "Pop-up",
             "text": "Hold for NC transport",
             "date": "2026-09-08 13:30:09.714060"
           },
           {
-            "label": "Disclaimer",
-            "text": "I understand and agree as follows:\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.\nUntil the adoption is complete:\n(1) the Animal remains the property of APA!;\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;\n(7) APA! may take back the Animal at any time and for any reason;\n(8) I must return the Animal to APA! within 24 hours of request/demand;\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. \nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
+            "label": "Kennel Card / Website Memo",
+            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
             "date": "2026-09-16 13:30:35.515735"
           },
           {
@@ -8316,8 +8372,8 @@
             "date": "2026-09-16 13:30:35.515735"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they're ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
+            "label": "Disclaimer",
+            "text": "I understand and agree as follows:\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.\nUntil the adoption is complete:\n(1) the Animal remains the property of APA!;\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;\n(7) APA! may take back the Animal at any time and for any reason;\n(8) I must return the Animal to APA! within 24 hours of request/demand;\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. \nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
             "date": "2026-09-16 13:30:35.515735"
           }
         ],
@@ -8768,34 +8824,19 @@
             "date": "2026-11-28 14:30:09.692405"
           },
           {
-            "label": "Pop-up",
-            "text": "SX on 12/15",
+            "label": "Disclaimer",
+            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
             "date": "2026-11-30 14:30:13.770970"
           },
           {
-            "label": "Disclaimer",
-            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
+            "label": "Pop-up",
+            "text": "SX on 12/15",
             "date": "2026-11-30 14:30:13.770970"
           },
           {
             "label": "History",
             "text": "SX on 12/15",
             "date": "2026-12-08 14:30:11.357572"
-          },
-          {
-            "label": "Kennel Card / Website Memo",
-            "text": "APA!'s newest bundle of joy is Cougar! This tiny explorer has mapped every corner of his kennel and is ready for new adventures. We\u2019re still working on discovering what toys and treats will win Cougar\u2019s heart, so check back soon to find out more!\n\nFor more information or to meet Cougar, please email adopt@austinpetsalive.org.\n\nAll APA! cats are fully vetted, spayed or neutered, and have updated vaccines and a microchip. Lifetime support is offered by our Cat Behavior Team.",
-            "date": "2026-12-15 14:30:12.258493"
-          },
-          {
-            "label": "History",
-            "text": "SX on 12/15",
-            "date": "2026-12-15 14:30:12.258493"
-          },
-          {
-            "label": "Disclaimer",
-            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
-            "date": "2026-12-15 14:30:12.258493"
           }
         ],
         "attributes": [],
@@ -9128,7 +9169,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 8,
+      "age": 9,
       "animalDoB": "2026-03-15",
       "color": "Orange/White",
       "status": "Healthy in Home",
@@ -10321,13 +10362,13 @@
             "date": "2026-11-28 14:30:09.692405"
           },
           {
-            "label": "Disclaimer",
-            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
+            "label": "Pop-up",
+            "text": "SX on 12/1",
             "date": "2026-11-30 14:30:13.770970"
           },
           {
-            "label": "Pop-up",
-            "text": "SX on 12/1",
+            "label": "Disclaimer",
+            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
             "date": "2026-11-30 14:30:13.770970"
           },
           {
@@ -10417,11 +10458,6 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/c3aae24b4362a12b95dd172921c7e728/4ab2781193eff814a9aabe10aa43e509.jpeg",
         "memos": [
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi, I\u2019m Dottler!\n\nI\u2019m a precious little black kitten with an adorable face and a whole lot of kitten charm! I\u2019m ready to wiggle my way into your heart and fill your home with love, laughter, and plenty of playful adventures. Everything is exciting when you\u2019re a kitten, and I can\u2019t wait to explore the world with a family who will help me grow into the wonderful cat I\u2019m meant to be!\n\nI\u2019m searching for a loving forever home where I can feel safe, be cherished, and enjoy all the fun and snuggles that come with being part of a family. If you\u2019ve been thinking about adding a furry little friend to your life, I hope you\u2019ll come meet me. I might be small, but I have so much love waiting just for you!\n\nCould I be the little shadow you\u2019ve been missing? Adopt me, Dottler, and let\u2019s start our happily ever after together! \n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.",
-            "date": "2026-11-13 14:30:12.878444"
-          },
-          {
             "label": "Partner Attributes",
             "text": "Attributes from Shelter Pet Adoption Center - APA!: Spay/Neuter Still Needed",
             "date": "2026-11-13 14:30:12.878444"
@@ -10429,6 +10465,11 @@
           {
             "label": "Disclaimer",
             "text": "This Addendum supplements your Adoption Contract with Austin Pets Alive! and outlines your obligations regarding the spay/neuter of your adopted pet.\n\n1. Veterinary Care and Spay/Neuter Requirement\nI understand and agree to the following:\n(a) If my adopted pet has been released to me before being spayed or neutered, I agree to have the surgery completed within 90 days of the adoption date\n(b) I will follow veterinary guidelines to ensure my pet is fully vaccinated and protected from common diseases.\n(c) I understand that I am responsible for managing, training, and socializing my pet to develop appropriate behavior.\n\n2. Spay/Neuter Scheduling Options\nWithin two weeks of adoption, Shelter Pet Adoption Center staff will contact me by phone or email to schedule a spay/neuter appointment with one of Austin Pets Alive!\u2019s veterinary partners.\n(a) If I choose this option, Austin Pets Alive! will cover the cost of the surgery and required medications directly related to that procedure.\n(b) I understand that any additional services (vaccinations, elective procedures, or other treatments) will be my financial responsibility.\n(c) Post-surgery complications due to non-compliance as decided by Austin Pets Alive! will be my responsibility\n\n3. Using a Private Veterinarian\nI may choose to schedule the surgery with my own licensed veterinarian. In that case, I am responsible for all related costs. Proof of spay/neuter (such as a veterinary invoice or certificate) must be submitted to NCteam@austinpetsalive.org within 90 days of adoption.\n\n4. Compliance\nFailure to provide proof of spay/neuter within 90 days may result in follow-up contact from Austin Pets Alive! and may be considered a breach of the adoption contract.\n\nA Friendly Note: You are not required to use your own vet, but doing so helps stretch our limited nonprofit resources and allows us to save more pets in need. Every time an adopter covers this cost, it helps us reach another animal waiting for help.\n\nAdopter Acknowledgment\nBy signing the adoption contract, I acknowledge that I have read, understand, and agree to the terms of this Spay/Neuter Addendum.",
+            "date": "2026-11-13 14:30:12.878444"
+          },
+          {
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi, I\u2019m Dottler!\n\nI\u2019m a precious little black kitten with an adorable face and a whole lot of kitten charm! I\u2019m ready to wiggle my way into your heart and fill your home with love, laughter, and plenty of playful adventures. Everything is exciting when you\u2019re a kitten, and I can\u2019t wait to explore the world with a family who will help me grow into the wonderful cat I\u2019m meant to be!\n\nI\u2019m searching for a loving forever home where I can feel safe, be cherished, and enjoy all the fun and snuggles that come with being part of a family. If you\u2019ve been thinking about adding a furry little friend to your life, I hope you\u2019ll come meet me. I might be small, but I have so much love waiting just for you!\n\nCould I be the little shadow you\u2019ve been missing? Adopt me, Dottler, and let\u2019s start our happily ever after together! \n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.",
             "date": "2026-11-13 14:30:12.878444"
           },
           {
@@ -10442,13 +10483,13 @@
             "date": "2026-11-15 14:30:11.378163"
           },
           {
-            "label": "Pop-up",
-            "text": "SX on 11/17",
+            "label": "Disclaimer",
+            "text": "The animal you are adopting has been exposed to or is currently being monitored for symptoms of ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
             "date": "2026-11-16 14:30:13.541001"
           },
           {
-            "label": "Disclaimer",
-            "text": "The animal you are adopting has been exposed to or is currently being monitored for symptoms of ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
+            "label": "Pop-up",
+            "text": "SX on 11/17",
             "date": "2026-11-16 14:30:13.541001"
           },
           {
@@ -12066,8 +12107,8 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/632b4829d59e1275648811038afb0bac/7e6c59cc95354794e5d656ee1b81392f.jpeg",
         "memos": [
           {
-            "label": "Pop-up",
-            "text": "Going to APA Elgin Hub. Transport will be arranged. -WB 3/26",
+            "label": "Intake",
+            "text": "*",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
@@ -12076,8 +12117,8 @@
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Intake",
-            "text": "*",
+            "label": "Pop-up",
+            "text": "Going to APA Elgin Hub. Transport will be arranged. -WB 3/26",
             "date": "2026-03-31 13:30:09.059832"
           }
         ],
@@ -14432,13 +14473,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/d035c8bcba7395792e9667e936dbf67d/ec12f914015f2c49eddbc236ed6e1f40.jpg",
         "memos": [
           {
-            "label": "Medical",
-            "text": "Very pregnant due any time!",
+            "label": "Pop-up",
+            "text": "Very sweet",
             "date": "2026-11-03 14:30:10.336753"
           },
           {
-            "label": "Pop-up",
-            "text": "Very sweet",
+            "label": "Medical",
+            "text": "Very pregnant due any time!",
             "date": "2026-11-03 14:30:10.336753"
           },
           {
@@ -14618,7 +14659,7 @@
       "age": 2,
       "animalDoB": "2026-10-02",
       "color": "Grey/White",
-      "status": "Available  - Foster to Adopt (Foster)",
+      "status": "Healthy in Home",
       "sizeGroup": "",
       "weight": 2.1,
       "altered": true,
@@ -14642,6 +14683,18 @@
           },
           {
             "date": "2026-12-12",
+            "event": "intake",
+            "type": "Intake.FosterReturn",
+            "subtype": ""
+          },
+          {
+            "date": "2026-12-16",
+            "event": "outcome",
+            "type": "Outcome.Adoption",
+            "subtype": "Cats - NCSPAC (Foster)"
+          },
+          {
+            "date": "2026-12-16",
             "event": "intake",
             "type": "Intake.FosterReturn",
             "subtype": ""
@@ -15305,7 +15358,7 @@
       "species": "Dog",
       "breed": "Cattle Dog, Australian (Blue Heeler)/Mixed Breed (Medium)",
       "sex": "Female",
-      "age": 70,
+      "age": 71,
       "animalDoB": "2021-01-16",
       "color": "Blue/Tan",
       "status": "Healthy in Home",
@@ -15809,7 +15862,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/1bd440bb5e001b486ae1a409b138b5b1/3018ffd25906f89b3c472ea5749a1508.jpg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/60329f90f6566f51936b89454cf20770/0f2dd7da4d0216854c2533591c02b436.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -15851,7 +15904,7 @@
         "altered": false,
         "arrivalDate": "2026-10-20",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/1bd440bb5e001b486ae1a409b138b5b1/3018ffd25906f89b3c472ea5749a1508.jpg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/60329f90f6566f51936b89454cf20770/0f2dd7da4d0216854c2533591c02b436.jpeg",
         "memos": [],
         "attributes": [],
         "history": [
@@ -16084,7 +16137,7 @@
       "species": "Dog",
       "breed": "Mixed Breed (Medium)",
       "sex": "Female",
-      "age": 69,
+      "age": 70,
       "animalDoB": "2021-02-16",
       "color": "Cream/Black",
       "status": "Healthy in Home",
@@ -16177,7 +16230,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 21,
+      "age": 22,
       "animalDoB": "2025-02-16",
       "color": "Brown/White",
       "status": "Healthy in Home",
@@ -16542,7 +16595,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 28,
+      "age": 29,
       "animalDoB": "2024-07-16",
       "color": "Black",
       "status": "Healthy in Home",
@@ -16673,7 +16726,7 @@
       "age": 12,
       "animalDoB": "2025-12-14",
       "color": "Calico",
-      "status": "Available (Shelter)",
+      "status": "Available (Foster)",
       "sizeGroup": "",
       "weight": 7.12,
       "altered": true,
@@ -16692,6 +16745,12 @@
             "event": "intake",
             "type": "Intake.Stray",
             "subtype": "Public Drop Off"
+          },
+          {
+            "date": "2026-12-15",
+            "event": "outcome",
+            "type": "Outcome.Foster",
+            "subtype": ""
           }
         ]
       },
@@ -17358,7 +17417,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 19,
+      "age": 20,
       "animalDoB": "2025-04-16",
       "color": "Black",
       "status": "Healthy in Home",
@@ -17886,7 +17945,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 63,
+      "age": 64,
       "animalDoB": "2021-08-16",
       "color": "Brown",
       "status": "Healthy in Home",
@@ -17984,7 +18043,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/4d92fcc8f77ff941f4ffd03c9f11747d/54257ee3bdeb546e2ff433ff1fcf7766.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/543707fbf22fb9cbe361d74903bcaff5/1c7bfa5b6966b58e415171e09d1527d2.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -18014,7 +18073,7 @@
         "altered": true,
         "arrivalDate": "2026-07-03",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/4d92fcc8f77ff941f4ffd03c9f11747d/54257ee3bdeb546e2ff433ff1fcf7766.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/543707fbf22fb9cbe361d74903bcaff5/1c7bfa5b6966b58e415171e09d1527d2.jpeg",
         "memos": [],
         "attributes": [],
         "history": [
@@ -18529,13 +18588,13 @@
             "date": "2026-03-08 13:30:08.433072"
           },
           {
-            "label": "Behavioral",
-            "text": "Staff are now able to walk him without an additional staff member present. He is a big chewer and does well with a benebone or other hard chew toy. He will chew up and ingest soft toys",
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi there! My name is Koda, and I\u2019m a 10-month-old Husky/Shepherd mix with a big love for toys! I can be a little shy when meeting new people, so I appreciate a little patience and gentle encouragement as I get to know you. Once I start feeling comfortable, my love for play really shines!\n\nI\u2019m still learning how to walk on a leash, so I\u2019ll need a family who can help me build confidence and practice as I grow. With time, consistency, and lots of positive reinforcement, I\u2019m excited to keep learning and discovering the world around me. At my age, I have so much potential and plenty of adventures ahead!\n\nIf you\u2019re looking for a sweet young pup who loves toys and is ready to learn, I could be the perfect addition to your family. I can\u2019t wait to find someone who will help me come out of my shell and show me just how wonderful life can be!\n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.",
             "date": "2026-10-23 13:30:22.237418"
           },
           {
-            "label": "Return",
-            "text": "From owner who returned him-\"I would be happy to help. Yeah since in my home he only came to me. I worked with him to walk on a leash and he was still hesitant and nervous. If he ever saw another person not in my home he was anxious. He is also afraid of coming up the stairs. I tried positive reinforcement. I would use treats and praise when he took a step up. I have my service dog. He is 4 and he is a golden retriever. They were best friends until about 3 months ago. They were all here before Koda. I also have 2 older Poms. He would always go my younger Pom. So Gizmo would hide. My oldest Teddy is 10yrs old and she let him know hey don\u2019t mess with me. So he left her alone after a couple weeks of times Teddy nipped at him. Shes a grouchy old lady. Now with my service dog. I would let them out together and get them each equal things. I know that doesn\u2019t make a difference with some dogs. They are like little kids always wanting what the other has. Lol I am not sure what started the fight\u2026but I see Koda and Obi fully biting at each other. Idk why there were no toys or treats out at the time. My husband had to pull them apart a couple times. We were hoping to have it sorted out because Koda was starting to respond better with me. They both slept in their kennels at night. Fed at the same time and same room. He loves playing with his toys and he loves his treats and getting lots of pets. I would invite him up on the couch  and give him belly rubs. He was skittish around people he didn\u2019t see every day. He was a bit afraid of my sister in laws cat\u2026but she can be a witch sometimes. She was also adopted from Petco. I hate that I had to give him back. He is such a sweet dog. Scared and anxious\u2026but he is by no means a bad dog. I think he needs a family who can give him more one on one attention than I could. He was always anxious or scared. He loves playing fetch when his brain slows down enough to say oh that\u2019s what we are playing. He picks up on things pretty quick. It took me 30mins to get him to sit stay and wait until his food was ready and his water was poured. Then I would release him by saying ok and same thing when I let him out of his kennel. I would ask him to sit and wait before I opened the door.\" They refused to get him neutered despite lots of follow up from our team. The owner said he was going after her resident dogs and that's pretty much all the information I could get. She refused to talk on the phone. He never received vet care after adoption. She said he was good with dogs at the dog park but not in her home. He pancakes on leash and I finally had to carry him to a kennel last night and he expressed his anal glands everywhere he was so scared. Vol. Katherine and her husband sat with him for an hour on 10/16, 10/17, and may come 10/18 and it took a minute for him to warm up, but eventually they got him playing with his ball, giving kisses, and eating treats. ",
+            "label": "Medical",
+            "text": "Put on trazodone and gabapentin. Noticed potential gait abnormality in back legs. Please note weight is an estimate as we were not able to get him on a scale.",
             "date": "2026-10-23 13:30:22.237418"
           },
           {
@@ -18544,13 +18603,13 @@
             "date": "2026-10-23 13:30:22.237418"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi there! My name is Koda, and I\u2019m a 10-month-old Husky/Shepherd mix with a big love for toys! I can be a little shy when meeting new people, so I appreciate a little patience and gentle encouragement as I get to know you. Once I start feeling comfortable, my love for play really shines!\n\nI\u2019m still learning how to walk on a leash, so I\u2019ll need a family who can help me build confidence and practice as I grow. With time, consistency, and lots of positive reinforcement, I\u2019m excited to keep learning and discovering the world around me. At my age, I have so much potential and plenty of adventures ahead!\n\nIf you\u2019re looking for a sweet young pup who loves toys and is ready to learn, I could be the perfect addition to your family. I can\u2019t wait to find someone who will help me come out of my shell and show me just how wonderful life can be!\n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.",
+            "label": "Behavioral",
+            "text": "Staff are now able to walk him without an additional staff member present. He is a big chewer and does well with a benebone or other hard chew toy. He will chew up and ingest soft toys",
             "date": "2026-10-23 13:30:22.237418"
           },
           {
-            "label": "Medical",
-            "text": "Put on trazodone and gabapentin. Noticed potential gait abnormality in back legs. Please note weight is an estimate as we were not able to get him on a scale.",
+            "label": "Return",
+            "text": "From owner who returned him-\"I would be happy to help. Yeah since in my home he only came to me. I worked with him to walk on a leash and he was still hesitant and nervous. If he ever saw another person not in my home he was anxious. He is also afraid of coming up the stairs. I tried positive reinforcement. I would use treats and praise when he took a step up. I have my service dog. He is 4 and he is a golden retriever. They were best friends until about 3 months ago. They were all here before Koda. I also have 2 older Poms. He would always go my younger Pom. So Gizmo would hide. My oldest Teddy is 10yrs old and she let him know hey don\u2019t mess with me. So he left her alone after a couple weeks of times Teddy nipped at him. Shes a grouchy old lady. Now with my service dog. I would let them out together and get them each equal things. I know that doesn\u2019t make a difference with some dogs. They are like little kids always wanting what the other has. Lol I am not sure what started the fight\u2026but I see Koda and Obi fully biting at each other. Idk why there were no toys or treats out at the time. My husband had to pull them apart a couple times. We were hoping to have it sorted out because Koda was starting to respond better with me. They both slept in their kennels at night. Fed at the same time and same room. He loves playing with his toys and he loves his treats and getting lots of pets. I would invite him up on the couch  and give him belly rubs. He was skittish around people he didn\u2019t see every day. He was a bit afraid of my sister in laws cat\u2026but she can be a witch sometimes. She was also adopted from Petco. I hate that I had to give him back. He is such a sweet dog. Scared and anxious\u2026but he is by no means a bad dog. I think he needs a family who can give him more one on one attention than I could. He was always anxious or scared. He loves playing fetch when his brain slows down enough to say oh that\u2019s what we are playing. He picks up on things pretty quick. It took me 30mins to get him to sit stay and wait until his food was ready and his water was poured. Then I would release him by saying ok and same thing when I let him out of his kennel. I would ask him to sit and wait before I opened the door.\" They refused to get him neutered despite lots of follow up from our team. The owner said he was going after her resident dogs and that's pretty much all the information I could get. She refused to talk on the phone. He never received vet care after adoption. She said he was good with dogs at the dog park but not in her home. He pancakes on leash and I finally had to carry him to a kennel last night and he expressed his anal glands everywhere he was so scared. Vol. Katherine and her husband sat with him for an hour on 10/16, 10/17, and may come 10/18 and it took a minute for him to warm up, but eventually they got him playing with his ball, giving kisses, and eating treats. ",
             "date": "2026-10-23 13:30:22.237418"
           },
           {
@@ -18564,13 +18623,13 @@
             "date": "2026-10-26 13:30:15.200192"
           },
           {
-            "label": "Behavioral",
-            "text": "George is getting more reactive since being at the transport hub. The other barking dogs seem to trigger him. When staff members walk by his kennel he erupts and will jump at the fence barking and growling. He does not like other dogs passing his kennel. Still untrusting of people and I think would benefit from a quiet, foster home",
+            "label": "Kennel Card / Website Memo",
+            "text": "Hi there! My name is George, and I\u2019m a Husky/Shepherd mix with a big love for toys! I can be a little shy when meeting new people, so I appreciate a little patience and gentle encouragement as I get to know you. Once I start feeling comfortable, my love for play really shines!\n\nI\u2019m still learning how to walk on a leash, so I\u2019ll need a family who can help me build confidence and practice as I grow. With time, consistency, and lots of positive reinforcement, I\u2019m excited to keep learning and discovering the world around me. At my age, I have so much potential and plenty of adventures ahead!\n\nIf you\u2019re looking for a sweet young pup who loves toys and is ready to learn, I could be the perfect addition to your family. I can\u2019t wait to find someone who will help me come out of my shell and show me just how wonderful life can be!",
             "date": "2026-10-28 13:30:18.788879"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Hi there! My name is George, and I\u2019m a Husky/Shepherd mix with a big love for toys! I can be a little shy when meeting new people, so I appreciate a little patience and gentle encouragement as I get to know you. Once I start feeling comfortable, my love for play really shines!\n\nI\u2019m still learning how to walk on a leash, so I\u2019ll need a family who can help me build confidence and practice as I grow. With time, consistency, and lots of positive reinforcement, I\u2019m excited to keep learning and discovering the world around me. At my age, I have so much potential and plenty of adventures ahead!\n\nIf you\u2019re looking for a sweet young pup who loves toys and is ready to learn, I could be the perfect addition to your family. I can\u2019t wait to find someone who will help me come out of my shell and show me just how wonderful life can be!",
+            "label": "Behavioral",
+            "text": "George is getting more reactive since being at the transport hub. The other barking dogs seem to trigger him. When staff members walk by his kennel he erupts and will jump at the fence barking and growling. He does not like other dogs passing his kennel. Still untrusting of people and I think would benefit from a quiet, foster home",
             "date": "2026-10-28 13:30:18.788879"
           },
           {
@@ -19033,24 +19092,19 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/8a5b8b2145ed3fe34fae7c7420fa6aeb/e5577237dffaaa609800cc700c2034ee.jpeg",
         "memos": [
           {
-            "label": "Intake",
-            "text": "Owner Surrender, The owner is unable to afford their care and is surrendering them to the shelter. They are very friendly and playful. They get along well with both male and female dogs. They previously lived indoors and are house-trained.",
+            "label": "Outcome",
+            "text": "Parvo+",
             "date": "2026-09-03 13:30:10.808601"
           },
           {
-            "label": "Outcome",
-            "text": "Parvo+",
+            "label": "Intake",
+            "text": "Owner Surrender, The owner is unable to afford their care and is surrendering them to the shelter. They are very friendly and playful. They get along well with both male and female dogs. They previously lived indoors and are house-trained.",
             "date": "2026-09-03 13:30:10.808601"
           },
           {
             "label": "Kennel Card / Website Memo",
             "text": "They didn\u2019t give up\u2026and neither did we \ud83d\udc9b This little fighter is on the path to beat parvo, showing us every day what resilience truly means. They\u2019ll be ready for a home soon and they deserve a place filled with love, care, and happiness. They still need to test negative before they&#039;re ready to go home, but you can come meet them now!  To learn how to welcome them into your family, email tarrytown.dog@austinpetsalive.org.",
             "date": "2026-09-03 13:30:10.808601"
-          },
-          {
-            "label": "Prior Shelter/Rescue Notes",
-            "text": "Owner Surrender, The owner is unable to afford their care and is surrendering them to the shelter. They are very friendly and playful. They get along well with both male and female dogs. They previously lived indoors and are house-trained.",
-            "date": "2026-09-07 13:30:12.091777"
           },
           {
             "label": "Pop-up",
@@ -19060,6 +19114,11 @@
           {
             "label": "History",
             "text": "Parvo+",
+            "date": "2026-09-07 13:30:12.091777"
+          },
+          {
+            "label": "Prior Shelter/Rescue Notes",
+            "text": "Owner Surrender, The owner is unable to afford their care and is surrendering them to the shelter. They are very friendly and playful. They get along well with both male and female dogs. They previously lived indoors and are house-trained.",
             "date": "2026-09-07 13:30:12.091777"
           },
           {
@@ -19168,21 +19227,6 @@
             "label": "History",
             "text": "SX on 12/1",
             "date": "2026-12-03 14:30:17.069304"
-          },
-          {
-            "label": "Kennel Card / Website Memo",
-            "text": "Howdy, friends! My name is Lasso, and I\u2019m a sweet 5-month-old girl ready to rope my way right into your heart! I\u2019m still a young kitten with plenty of growing, exploring, and learning ahead of me. I\u2019m looking forward to discovering all the fun things that come with having a forever home, from exciting toys and cozy nap spots to making special memories with my new family.\n\nI may be small, but I\u2019m ready for a lifetime of love and companionship! I\u2019m dreaming of a family who will give me a safe place to call home and make me feel like the special girl I am. So, what do you say? Are you ready to let this little Lasso capture your heart?\n\nIf you\u2019re interested in adopting or fostering me, you can call 704-266-3647 or email NCteam@austinpetsalive.org to learn more.",
-            "date": "2026-12-15 14:30:12.258493"
-          },
-          {
-            "label": "History",
-            "text": "SX on 12/1",
-            "date": "2026-12-15 14:30:12.258493"
-          },
-          {
-            "label": "Disclaimer",
-            "text": "This animal is currently undergoing treatment for ringworm, a zoonotic fungal skin infection. Please refer to the attached Ringworm Information Sheet.",
-            "date": "2026-12-15 14:30:12.258493"
           }
         ],
         "attributes": [],
@@ -19215,7 +19259,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 17,
+      "age": 18,
       "animalDoB": "2025-06-16",
       "color": "Blue",
       "status": "Healthy in Home",
@@ -19246,6 +19290,31 @@
             "subtype": "Cats - NCSPAC"
           }
         ]
+      },
+      "austin": null
+    },
+    {
+      "id": "215252077",
+      "aid": "1394",
+      "name": "Lenny",
+      "species": "Cat",
+      "breed": "Domestic Shorthair",
+      "sex": "Male",
+      "age": 4,
+      "animalDoB": "2026-08-12",
+      "color": "Orange",
+      "status": "Pre-Intake - Local NC Partner",
+      "sizeGroup": "",
+      "weight": null,
+      "altered": true,
+      "arrivalDate": null,
+      "websiteMemo": "",
+      "origin": null,
+      "photo": null,
+      "nc": {
+        "memos": [],
+        "attributes": [],
+        "history": []
       },
       "austin": null
     },
@@ -19396,6 +19465,31 @@
             "subtype": "Cats - NCSPAC"
           }
         ]
+      },
+      "austin": null
+    },
+    {
+      "id": "215252117",
+      "aid": "1396",
+      "name": "Leon",
+      "species": "Cat",
+      "breed": "Domestic Medium Hair",
+      "sex": "Male",
+      "age": 6,
+      "animalDoB": "2026-06-15",
+      "color": "Grey/White",
+      "status": "Pre-Intake - Local NC Partner",
+      "sizeGroup": "",
+      "weight": null,
+      "altered": true,
+      "arrivalDate": null,
+      "websiteMemo": "",
+      "origin": null,
+      "photo": null,
+      "nc": {
+        "memos": [],
+        "attributes": [],
+        "history": []
       },
       "austin": null
     },
@@ -19635,7 +19729,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 11,
+      "age": 12,
       "animalDoB": "2025-12-16",
       "color": "Grey",
       "status": "Healthy in Home",
@@ -20239,7 +20333,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 19,
+      "age": 20,
       "animalDoB": "2025-04-16",
       "color": "Brown",
       "status": "Healthy in Home",
@@ -20990,13 +21084,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/ec8c1c040a1e34ce9352536f37d23410/d733063e41873b9136c3fa8dbc7c0e0c.jpg",
         "memos": [
           {
-            "label": "Intake",
-            "text": "Owner Surrender",
+            "label": "Outcome",
+            "text": "Elgin Hub",
             "date": "2026-07-23 13:30:09.497240"
           },
           {
-            "label": "Outcome",
-            "text": "Elgin Hub",
+            "label": "Intake",
+            "text": "Owner Surrender",
             "date": "2026-07-23 13:30:09.497240"
           }
         ],
@@ -21699,7 +21793,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/20f427bf1b425822355186e41005d7bf/12b888cc65d444db831fb0e77a8a9616.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/ff27bf28f1c492c09ffbebc7dd8477c7/c40f964d5e62fbc32bf277b5159ee41f.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -21729,7 +21823,7 @@
         "altered": true,
         "arrivalDate": "2026-07-03",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/20f427bf1b425822355186e41005d7bf/12b888cc65d444db831fb0e77a8a9616.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/ff27bf28f1c492c09ffbebc7dd8477c7/c40f964d5e62fbc32bf277b5159ee41f.jpeg",
         "memos": [],
         "attributes": [],
         "history": [
@@ -21931,7 +22025,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 14,
+      "age": 15,
       "animalDoB": "2025-09-16",
       "color": "White/Grey",
       "status": "Healthy in Home",
@@ -22514,7 +22608,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 43,
+      "age": 44,
       "animalDoB": "2023-04-16",
       "color": "Brown",
       "status": "Transferred Out",
@@ -23337,7 +23431,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Female",
-      "age": 26,
+      "age": 27,
       "animalDoB": "2024-09-16",
       "color": "Tortoise",
       "status": "Healthy in Home",
@@ -24431,23 +24525,23 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/1d07b76c2a254a0bcd4218677888df02/439b381efa8c2f33095f34f230b27fd2.jpeg",
         "memos": [
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Meet this sweet, playful kitten who&#039;s full of curiosity, cuddles, and kitten-sized zoomies! Like all kittens, they will need a little time to adjust to a new home before their personality truly shines. For their health and safety, this kitten is looking for a loving indoor-only home. \ud83d\udc3e\ud83d\udc95",
-            "date": "2026-08-06 13:30:11.562587"
-          },
-          {
-            "label": "Partner Attributes",
-            "text": "Attributes from Bastrop County Animal Services: Located at Petsmart Habitat (not at shelter), Inside only",
-            "date": "2026-08-06 13:30:11.562587"
-          },
-          {
             "label": "Pop-up",
             "text": "Mary Kate from Petsmart will be adopting, however Niblet has signs of URI (drainage and sneezing). She will take home and medicate vs it having to come to shelter for treatment. Sending meds home. -WB 7/24",
             "date": "2026-08-06 13:30:11.562587"
           },
           {
+            "label": "Kennel Card / Website Memo",
+            "text": "Meet this sweet, playful kitten who&#039;s full of curiosity, cuddles, and kitten-sized zoomies! Like all kittens, they will need a little time to adjust to a new home before their personality truly shines. For their health and safety, this kitten is looking for a loving indoor-only home. \ud83d\udc3e\ud83d\udc95",
+            "date": "2026-08-06 13:30:11.562587"
+          },
+          {
             "label": "Outcome",
             "text": ".",
+            "date": "2026-08-06 13:30:11.562587"
+          },
+          {
+            "label": "Partner Attributes",
+            "text": "Attributes from Bastrop County Animal Services: Located at Petsmart Habitat (not at shelter), Inside only",
             "date": "2026-08-06 13:30:11.562587"
           }
         ],
@@ -24696,13 +24790,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/f4c85a719042c6284ed54b81cf753659/cde82f0cf627b7f6daf9cfe1ac04e762.jpeg",
         "memos": [
           {
-            "label": "Outcome",
-            "text": "Elgin Hub",
+            "label": "Intake",
+            "text": "found as stray",
             "date": "2026-07-23 13:30:09.497240"
           },
           {
-            "label": "Intake",
-            "text": "found as stray",
+            "label": "Outcome",
+            "text": "Elgin Hub",
             "date": "2026-07-23 13:30:09.497240"
           }
         ],
@@ -24826,13 +24920,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/ae4689f9d55c580a1335fdaee9e0532a/492e9729a6f3119f8ea3969919383b0a.jpg",
         "memos": [
           {
-            "label": "Outcome",
-            "text": "Elgin Hub",
+            "label": "Intake",
+            "text": "Found as a stray",
             "date": "2026-07-23 13:30:09.497240"
           },
           {
-            "label": "Intake",
-            "text": "Found as a stray",
+            "label": "Outcome",
+            "text": "Elgin Hub",
             "date": "2026-07-23 13:30:09.497240"
           }
         ],
@@ -25599,15 +25693,15 @@
           },
           {
             "date": "2026-12-14",
-            "event": "intake",
-            "type": "Intake.FosterReturn",
-            "subtype": ""
-          },
-          {
-            "date": "2026-12-14",
             "event": "outcome",
             "type": "Outcome.Adoption",
             "subtype": "Cats - NCSPAC (Foster)"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "intake",
+            "type": "Intake.FosterReturn",
+            "subtype": ""
           }
         ]
       },
@@ -25856,7 +25950,7 @@
       "age": 2,
       "animalDoB": "2026-10-02",
       "color": "Grey/White",
-      "status": "Available  - Foster to Adopt (Foster)",
+      "status": "Healthy in Home",
       "sizeGroup": "",
       "weight": 2.18,
       "altered": true,
@@ -25881,6 +25975,18 @@
           },
           {
             "date": "2026-12-12",
+            "event": "intake",
+            "type": "Intake.FosterReturn",
+            "subtype": ""
+          },
+          {
+            "date": "2026-12-16",
+            "event": "outcome",
+            "type": "Outcome.Adoption",
+            "subtype": "Cats - NCSPAC (Foster)"
+          },
+          {
+            "date": "2026-12-16",
             "event": "intake",
             "type": "Intake.FosterReturn",
             "subtype": ""
@@ -26266,15 +26372,15 @@
           },
           {
             "date": "2026-12-14",
-            "event": "intake",
-            "type": "Intake.FosterReturn",
-            "subtype": ""
-          },
-          {
-            "date": "2026-12-14",
             "event": "outcome",
             "type": "Outcome.Adoption",
             "subtype": "Cats - NCSPAC (Foster)"
+          },
+          {
+            "date": "2026-12-14",
+            "event": "intake",
+            "type": "Intake.FosterReturn",
+            "subtype": ""
           }
         ]
       },
@@ -26660,7 +26766,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/ca781aa65bc9ba1b3cdcb2550a239511/db774de79c9e92040a5608c1231f5e70.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/a8c15000a2e301bbd28b81a043b153fe/d35979e8ddd4ac906da388bf26b1e1b0.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -26714,7 +26820,7 @@
         "altered": false,
         "arrivalDate": "2026-10-20",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/ca781aa65bc9ba1b3cdcb2550a239511/db774de79c9e92040a5608c1231f5e70.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/a8c15000a2e301bbd28b81a043b153fe/d35979e8ddd4ac906da388bf26b1e1b0.jpeg",
         "memos": [
           {
             "label": "Next Steps",
@@ -27556,13 +27662,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/35a0825fb61036124af5172dfad09178/0c4ded4e868777fa049c9a68e801784c.jpg",
         "memos": [
           {
-            "label": "Outcome",
-            "text": "OOS Elgin Hub",
+            "label": "Intake",
+            "text": "Dog was accidentally administered Effitix in nasal cavity",
             "date": "2026-08-22 13:30:08.809461"
           },
           {
-            "label": "Partner Attributes",
-            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
+            "label": "Outcome",
+            "text": "OOS Elgin Hub",
             "date": "2026-08-22 13:30:08.809461"
           },
           {
@@ -27571,8 +27677,8 @@
             "date": "2026-08-22 13:30:08.809461"
           },
           {
-            "label": "Intake",
-            "text": "Dog was accidentally administered Effitix in nasal cavity",
+            "label": "Partner Attributes",
+            "text": "Attributes from Bastrop County Animal Services: In Foster Care Not at the Shelter",
             "date": "2026-08-22 13:30:08.809461"
           },
           {
@@ -27956,13 +28062,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/12a403085bbec72c49d728998779ede4/bcfafe0ec4f0db1eb45e3a1f3ede6f6f.jpg",
         "memos": [
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Meet Pivot \u2013 a beautiful black cat with a personality just as lovely as her sleek coat. This sweet girl has a gentle charm and a curious spirit, always ready to quietly explore her surroundings or settle in for some well-deserved relaxation.<br />\n<br />\nPivot has a soft, affectionate side and enjoys spending time with her people, whether that\u2019s lounging nearby or soaking up gentle pets. She carries herself with a calm confidence, making her an easy companion to have around.<br />\n<br />\nWith her striking looks and loving nature, Pivot is ready to bring warmth, comfort, and a little bit of elegance into her forever home. Come meet this special girl and see just how quickly she\u2019ll win your heart!",
+            "label": "Outcome",
+            "text": "THANK YOU!!!!!!!!!",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Outcome",
-            "text": "THANK YOU!!!!!!!!!",
+            "label": "Kennel Card / Website Memo",
+            "text": "Meet Pivot \u2013 a beautiful black cat with a personality just as lovely as her sleek coat. This sweet girl has a gentle charm and a curious spirit, always ready to quietly explore her surroundings or settle in for some well-deserved relaxation.<br />\n<br />\nPivot has a soft, affectionate side and enjoys spending time with her people, whether that\u2019s lounging nearby or soaking up gentle pets. She carries herself with a calm confidence, making her an easy companion to have around.<br />\n<br />\nWith her striking looks and loving nature, Pivot is ready to bring warmth, comfort, and a little bit of elegance into her forever home. Come meet this special girl and see just how quickly she\u2019ll win your heart!",
             "date": "2026-03-31 13:30:09.059832"
           }
         ],
@@ -30213,7 +30319,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/4ed7bf8935d42aec0c9502d3278cbc89/9b361c6597fdca4eec2c35caf132d0f6.jpg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/79a59f4ba25e8acc42a4ec6ba622cdce/836fa6f31245313d06c7abbd553c9999.jpg",
       "nc": {
         "memos": [
           {
@@ -30268,7 +30374,7 @@
         "altered": false,
         "arrivalDate": "2026-05-10",
         "websiteMemo": "Rosie has survived parvovirus and is ready for a home!",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/4ed7bf8935d42aec0c9502d3278cbc89/9b361c6597fdca4eec2c35caf132d0f6.jpg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/79a59f4ba25e8acc42a4ec6ba622cdce/836fa6f31245313d06c7abbd553c9999.jpg",
         "memos": [
           {
             "label": "Kennel Card / Website Memo",
@@ -30510,6 +30616,11 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/2968e2d2fd12887bf8950a095b51aba4/bdc2e93acddd3d6833915a9b9a5d5e55.jpeg",
         "memos": [
           {
+            "label": "Kennel Card / Website Memo",
+            "text": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption.",
+            "date": "2026-02-26 14:30:09.601300"
+          },
+          {
             "label": "Pop-up",
             "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 3/3. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
             "date": "2026-02-26 14:30:09.601300"
@@ -30520,23 +30631,18 @@
             "date": "2026-02-26 14:30:09.601300"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption.",
-            "date": "2026-02-26 14:30:09.601300"
-          },
-          {
             "label": "Pop-up",
             "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters(no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 3/3. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. 1st Adopter: (Name)(Phone)(Email)  1st Back-up Adopter: (Name)(Phone)(Email)",
             "date": "2026-02-27 14:30:09.858707"
           },
           {
-            "label": "Behavioral",
-            "text": "3/3/26-Red Envelope, Dragon Dance, Strelka, Lantern- very scared puppies. They are backing into the corner and shaking. If you put them in the yard, I would use an xpen to let them hang out in. Sweet pups but VERY scared. ",
+            "label": "Disclaimer",
+            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
             "date": "2026-03-04 14:30:09.296082"
           },
           {
-            "label": "Disclaimer",
-            "text": "This animal has not been spayed/neutered yet and it is eligible for surgery at no additional cost through the APA! clinic within 90 days of adoption, unless a longer timeline is provided for by an APA! vet in any medical disclaimers.<br />\n<br />\nI agree to not breed the Animal or allow the Animal to be in a situation where the Animal may breed (e.g., left unattended outdoors or indoors with animals of the same species and opposite sex that are not spayed/neutered).<br />\nI will ensure that the Animal is spayed or neutered within 90 days of adoption, and I understand that the Spay/Neuter Deposit will be forfeited unless, within 90 days of the Animal\u2019s adoption: (1) the Animal is spayed/neutered; and (2)  satisfactory proof of the spay/neuter has been received by APA!.<br />\nI understand I may be contacted by Austin Pets Alive! about my deposit.<br />\n<br />\nI am opting to complete the spay/neuter procedure through the APA! clinic. I understand and agree that APA! does not provide elective diagnostic tests, including bloodwork, prior to treatment, or state of the art medical procedures. APA! will only provide the Animal with the spay/neuter procedure and if any other treatment or exams outside of what is provided for in my adoption contract are needed, they must be done through a private veterinarian.<br />\n<br />\nThe Animal already has a medical appointment scheduled for the spay/neuter procedure, as specified below, or I will contact APA!\u2019s medical clinic within five (5) days of adoption to schedule the spay/neuter procedure.<br />\n<br />\nDate/time of surgery appointment:<br />\nOR<br />\nDeadline to complete surgery (90 days from adoption):",
+            "label": "Behavioral",
+            "text": "3/3/26-Red Envelope, Dragon Dance, Strelka, Lantern- very scared puppies. They are backing into the corner and shaking. If you put them in the yard, I would use an xpen to let them hang out in. Sweet pups but VERY scared. ",
             "date": "2026-03-04 14:30:09.296082"
           },
           {
@@ -30545,13 +30651,13 @@
             "date": "2026-03-09 13:30:09.556134"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Looking for a little luck and a lot of love? Meet Red Envelope, a stunning all-black Labrador mix puppy with a heart of gold!<br />\n<br />\nTrue to her name, this shy sweet girl is a total gift. With her soulful eyes and soft, velvet-black fur, she is as charming as he is cute. Red Envelope is a gentle soul who loves to curl up in cozy blankets and offers the best puppy snuggles you could ask for. Like any young Lab mix, she\u2019s ready to learn, play, and grow into the loyal best friend you\u2019ve been waiting for.<br />\n<br />\nRed Envelope\u2019s Wishlist:<br />\n<br />\n- A cozy spot to nap (preferably right next to you!).<br />\n- Plenty of toys and treats for a growing girl.<br />\n- A patient family ready to guide her through all her puppy milestones.<br />\n<br />\nBring some extra fortune into your home\u2014adopt Red Envelope today!",
+            "label": "Feeding Amount and Plan",
+            "text": "1/3 cup Purina Healthy Formula Puppy Dry Food 3x daily",
             "date": "2026-03-11 13:30:11.337452"
           },
           {
-            "label": "Feeding Amount and Plan",
-            "text": "1/3 cup Purina Healthy Formula Puppy Dry Food 3x daily",
+            "label": "Kennel Card / Website Memo",
+            "text": "Looking for a little luck and a lot of love? Meet Red Envelope, a stunning all-black Labrador mix puppy with a heart of gold!<br />\n<br />\nTrue to her name, this shy sweet girl is a total gift. With her soulful eyes and soft, velvet-black fur, she is as charming as he is cute. Red Envelope is a gentle soul who loves to curl up in cozy blankets and offers the best puppy snuggles you could ask for. Like any young Lab mix, she\u2019s ready to learn, play, and grow into the loyal best friend you\u2019ve been waiting for.<br />\n<br />\nRed Envelope\u2019s Wishlist:<br />\n<br />\n- A cozy spot to nap (preferably right next to you!).<br />\n- Plenty of toys and treats for a growing girl.<br />\n- A patient family ready to guide her through all her puppy milestones.<br />\n<br />\nBring some extra fortune into your home\u2014adopt Red Envelope today!",
             "date": "2026-03-11 13:30:11.337452"
           }
         ],
@@ -31426,7 +31532,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/8d90d69dc2b60fe9239f83c2cc40c33a/b8f230be41af91859ddfa81e61defa45.png",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/db11f3f378b72c223cab1190901115d6/e1fe6ca2feae51e8f503df2e50ab3876.png",
       "nc": {
         "memos": [],
         "attributes": [
@@ -31506,7 +31612,7 @@
         "altered": false,
         "arrivalDate": "2026-08-18",
         "websiteMemo": "Don\u2019t let his tough-sounding name fool you\u2014Rugby is a big, gentle sweetheart who is looking for a loving home where he can truly bloom!\n\nRugby can be a little shy when meeting new people or stepping into new environments, but with a few soft treats and a patient, gentle voice, his sweet, affectionate personality shines right through. Once he knows he\u2019s safe, he\u2019ll be your most loyal sidekick. He seems very dog-friendly and takes great comfort in having canine buddies around!\n\nRugby\u2019s Highlights:\n\nSweet & Gentle: A quiet, loving boy who just wants to feel safe and adored.\n\nDog Friendly: Gets along well with other pups and enjoys doggy company.\n\nCrate Trained: House-proud and does wonderfully in his crate for cozy naps and quiet time.\n\nWorking on Skills: Needs a patient human to help him practice his leash-walking skills (he's learning that walkies are fun, not scary!).\n\nRugby is currently located at our Elgin facility. If you are interested in meeting him, please email us at transporthub@austinpetsalive.org",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/8d90d69dc2b60fe9239f83c2cc40c33a/b8f230be41af91859ddfa81e61defa45.png",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/db11f3f378b72c223cab1190901115d6/e1fe6ca2feae51e8f503df2e50ab3876.png",
         "memos": [
           {
             "label": "Kennel Card / Website Memo",
@@ -32133,7 +32239,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/bf4747a8b89d6bd195eab7feecf43cdf/ec8e06aab6c83da13a3609f9c39ea297.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/302cdecc2a5bba527ee4111e36d9e5fc/c1d36c96011f7c8e74eb96b6eaa955ff.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -32163,7 +32269,7 @@
         "altered": true,
         "arrivalDate": "2026-07-22",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/bf4747a8b89d6bd195eab7feecf43cdf/ec8e06aab6c83da13a3609f9c39ea297.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/302cdecc2a5bba527ee4111e36d9e5fc/c1d36c96011f7c8e74eb96b6eaa955ff.jpeg",
         "memos": [
           {
             "label": "Outcome",
@@ -34016,8 +34122,8 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/e0f16299ba8ad65475bb63ef6766e160/ef2e7c1ca8b1f12db2e6ad6a300fe96b.jpeg",
         "memos": [
           {
-            "label": "Pop-up",
-            "text": "Going to APA Elgin Hub 4/10. -WB 4/9",
+            "label": "Outcome",
+            "text": "Elgin Hub",
             "date": "2026-04-11 13:30:09.305293"
           },
           {
@@ -34026,8 +34132,8 @@
             "date": "2026-04-11 13:30:09.305293"
           },
           {
-            "label": "Outcome",
-            "text": "Elgin Hub",
+            "label": "Pop-up",
+            "text": "Going to APA Elgin Hub 4/10. -WB 4/9",
             "date": "2026-04-11 13:30:09.305293"
           }
         ],
@@ -34434,13 +34540,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/2ee699b7957b0c9e2c28c4e0ff033871/c358fb6591cd9067784307a1252d770e.jpg",
         "memos": [
           {
-            "label": "Outcome",
-            "text": "THANK YOU!!!!!!!!!",
+            "label": "Kennel Card / Website Memo",
+            "text": "Sweet Cheeks - 2-year-old spayed female<br />\n<br />\nMeet Sweet Cheeks \u2014 and as her name suggests, she is a total sweetheart! She\u2019s ready for all the affection you have to offer, whether that\u2019s cuddles, snuggles, kisses, or any kind of hands-on loving attention.<br />\n<br />\nSweet Cheeks adores being close to her people and thrives on warmth, comfort, and gentle companionship. She\u2019s the perfect little lovebug who is happiest when she\u2019s being doted on and showered with affection.<br />\n<br />\nIf you\u2019re looking for a soft, loving cuddle companion who will happily soak up all the love you can give, Sweet Cheeks is ready to meet you! \ud83d\udc3e2-year-old",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "Sweet Cheeks - 2-year-old spayed female<br />\n<br />\nMeet Sweet Cheeks \u2014 and as her name suggests, she is a total sweetheart! She\u2019s ready for all the affection you have to offer, whether that\u2019s cuddles, snuggles, kisses, or any kind of hands-on loving attention.<br />\n<br />\nSweet Cheeks adores being close to her people and thrives on warmth, comfort, and gentle companionship. She\u2019s the perfect little lovebug who is happiest when she\u2019s being doted on and showered with affection.<br />\n<br />\nIf you\u2019re looking for a soft, loving cuddle companion who will happily soak up all the love you can give, Sweet Cheeks is ready to meet you! \ud83d\udc3e2-year-old",
+            "label": "Outcome",
+            "text": "THANK YOU!!!!!!!!!",
             "date": "2026-03-31 13:30:09.059832"
           }
         ],
@@ -35801,7 +35907,7 @@
       "aid": "1391",
       "name": "Titi",
       "species": "Dog",
-      "breed": "Boxer/Mixed Breed (Medium)",
+      "breed": "Pyrenees, Great/Mixed Breed (Small)",
       "sex": "Female",
       "age": 6,
       "animalDoB": "2026-06-13",
@@ -37353,13 +37459,13 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/13482ce37fe34b9fed50c4d45597b8af/e8a45f3065aa02ec9e06de016cc8ad3f.jpeg",
         "memos": [
           {
-            "label": "Kennel Card / Website Memo",
-            "text": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption.",
+            "label": "Pop-up",
+            "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters(no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 5/16/26. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. 1st Adopter: (Name)(Phone)(Email)  1st Back-up Adopter: (Name)(Phone)(Email)",
             "date": "2026-05-12 13:30:10.869387"
           },
           {
-            "label": "Pop-up",
-            "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters(no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 5/16/26. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. 1st Adopter: (Name)(Phone)(Email)  1st Back-up Adopter: (Name)(Phone)(Email)",
+            "label": "Kennel Card / Website Memo",
+            "text": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption.",
             "date": "2026-05-12 13:30:10.869387"
           },
           {
@@ -37503,7 +37609,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/efd66a500326eb2a42456e5c3efe402e/cd212974f9a45d9d83239653be3fede7.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/220ba959c4a60562f73c953ffc7f75dd/2b3d0a0fa196000a6c4303d3e4f2092d.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -37557,7 +37663,7 @@
         "altered": true,
         "arrivalDate": "2026-07-22",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/efd66a500326eb2a42456e5c3efe402e/cd212974f9a45d9d83239653be3fede7.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/220ba959c4a60562f73c953ffc7f75dd/2b3d0a0fa196000a6c4303d3e4f2092d.jpeg",
         "memos": [
           {
             "label": "Outcome",
@@ -37919,7 +38025,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/3c4597029d3b111c836e059223d1b336/bfdf1995e39c72669e0beba1eeaf5cb9.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/9a94fab874f1c90ba068ef4b3c02be66/5f83857df17e65ece52ef4c065d4f878.jpg",
       "nc": {
         "memos": [],
         "attributes": [
@@ -37951,7 +38057,7 @@
         "altered": false,
         "arrivalDate": "2026-10-20",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/3c4597029d3b111c836e059223d1b336/bfdf1995e39c72669e0beba1eeaf5cb9.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/9a94fab874f1c90ba068ef4b3c02be66/5f83857df17e65ece52ef4c065d4f878.jpg",
         "memos": [],
         "attributes": [],
         "history": [
@@ -38247,6 +38353,11 @@
         "photo": "https://new-s3.shelterluv.com/profile-pictures/7b52d7ed2b0e731a40bceca6d161633c/74de4f860913fa3950a35cab3eff34a1.jpeg",
         "memos": [
           {
+            "label": "Disclaimer",
+            "text": "I understand and agree as follows:<br />\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.<br />\nUntil the adoption is complete:<br />\n(1) the Animal remains the property of APA!;<br />\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;<br />\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;<br />\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;<br />\n(7) APA! may take back the Animal at any time and for any reason;<br />\n(8) I must return the Animal to APA! within 24 hours of request/demand;<br />\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and<br />\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. <br />\nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.<br />\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.<br />\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
+            "date": "2026-02-25 14:30:09.120149"
+          },
+          {
             "label": "Pop-up",
             "text": "We will take 1 confirmed adopter and 1-2 back-up adopters or 1-2 fosters (no more than 5 people per dog total!) in case the first person falls through to adopt this dog while undergoing parvo treatment.  Will be retested on 2/29. After 3-5 Adopters have been lined up, dog\u2019s status should be changed to \u201cUnavailable-Medical Treatment\u201d and remove the \u201cFoster Needed Urgent\u201d attribute. <br />\n1st Adopter: (Name)(Phone)(Email)  <br />\n1st Back-up Adopter: (Name)(Phone)(Email)",
             "date": "2026-02-25 14:30:09.120149"
@@ -38254,11 +38365,6 @@
           {
             "label": "Kennel Card / Website Memo",
             "text": "This adorable pup is undergoing Parvo treatment through APA! and is expected to make a full recovery.  They are not quite out of the woods yet and will need a few more days to complete treatment before leaving the Parvo ward; but that doesn\u2019t mean they can\u2019t start getting the word out that they need an adopter lined up for when they are ready to leave!  If you are interested in learning more about me you can email tarrytown.dog@austinpetsalive.org.  Please be aware that they absolutely cannot go home until they test negative, but we will be taking 1-2 people\u2019s information to be lined up for their adoption.",
-            "date": "2026-02-25 14:30:09.120149"
-          },
-          {
-            "label": "Disclaimer",
-            "text": "I understand and agree as follows:<br />\nFull ownership of the animal described in this contract (\u201cAnimal\u201d) will be transferred to me only after the medical treatment outlined in the contract disclaimers has been completed either at Austin Pets Alive, Inc. (\u201cAPA!\u201d) or through a private veterinarian.<br />\nUntil the adoption is complete:<br />\n(1) the Animal remains the property of APA!;<br />\n(2) APA! maintains responsibility only for the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(3) I have assumed and am responsible for all medical treatment related to the Animal other than the Animal\u2019s Pre-Adopt Medical Treatment as outlined in this contract;<br />\n(4) APA! has full authority to make decisions related to the Pre-Adopt Medical Treatment for the Animal;<br />\n(5) APA! can only provide medical care and create treatment plans that are financially reasonable and responsible for the organization;<br />\n(6) APA! cannot provide heroic care for patients suffering from chronic or terminal diseases. End-of-life decisions are made based on quality of life weighed against what would be considered reasonable care for APA! to provide this pet;<br />\n(7) APA! may take back the Animal at any time and for any reason;<br />\n(8) I must return the Animal to APA! within 24 hours of request/demand;<br />\n(9) I must notify APA! if the Animal sustains a life-threatening injury or illness; and<br />\n(10) APA! must be notified of any euthanasia recommendation by a private veterinarian before the Animal is euthanized, unless the recommendation is made after 7:00 pm or before 10:00 am and is based on an emergency. <br />\nAll private veterinary expenses (including emergency services), whether incurred while the Animal is in Pre-Adopt status or after the Animal\u2019s adoption is finalized, are my responsibility and that I will not be reimbursed by APA! for any such expenses, unless specifically provided otherwise in this Agreement.<br />\nI must comply with the Animal\u2019s treatment plan and be proactive in the treatment and recovery of the Animal. If I am not, I understand that APA! may take the Animal back and cancel this adoption. I understand that if refuse to surrender the Animal to APA!, as required herein, APA! may outcome the animal as \u201cLost/Stolen\u201d and/or pursue any and all available legal remedies against me.<br />\nLong-term follow-up and care will be my responsibility and APA! will not be liable for complications.",
             "date": "2026-02-25 14:30:09.120149"
           },
           {
@@ -38729,7 +38835,7 @@
       "species": "Dog",
       "breed": "Pointer, German Shorthaired",
       "sex": "Male",
-      "age": 22,
+      "age": 23,
       "animalDoB": "2025-01-16",
       "color": "White/Black",
       "status": "Healthy in Home",
@@ -38815,13 +38921,13 @@
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Pop-up",
-            "text": "Going to APA Elgin Hub. Transport will be arranged. -WB 3/26",
+            "label": "Intake",
+            "text": "*",
             "date": "2026-03-31 13:30:09.059832"
           },
           {
-            "label": "Intake",
-            "text": "*",
+            "label": "Pop-up",
+            "text": "Going to APA Elgin Hub. Transport will be arranged. -WB 3/26",
             "date": "2026-03-31 13:30:09.059832"
           }
         ],
@@ -38849,7 +38955,7 @@
       "species": "Cat",
       "breed": "Domestic Shorthair",
       "sex": "Male",
-      "age": 19,
+      "age": 20,
       "animalDoB": "2025-04-16",
       "color": "Orange",
       "status": "Healthy in Home",
@@ -39386,7 +39492,7 @@
       "arrivalDate": null,
       "websiteMemo": "",
       "origin": "TX",
-      "photo": "https://new-s3.shelterluv.com/profile-pictures/0b2294a0425a92fcbee1bbdb8209318e/af37098d024410767b506746325ac7a0.jpeg",
+      "photo": "https://new-s3.shelterluv.com/profile-pictures/82552778005be90ca4d136cb833d293f/7b42d0bf6272adf393e5599fba8c7fe2.jpeg",
       "nc": {
         "memos": [],
         "attributes": [],
@@ -39416,7 +39522,7 @@
         "altered": true,
         "arrivalDate": "2026-07-03",
         "websiteMemo": "",
-        "photo": "https://new-s3.shelterluv.com/profile-pictures/0b2294a0425a92fcbee1bbdb8209318e/af37098d024410767b506746325ac7a0.jpeg",
+        "photo": "https://new-s3.shelterluv.com/profile-pictures/82552778005be90ca4d136cb833d293f/7b42d0bf6272adf393e5599fba8c7fe2.jpeg",
         "memos": [],
         "attributes": [],
         "history": [
