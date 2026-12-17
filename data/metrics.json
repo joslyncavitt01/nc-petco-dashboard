@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T12:08:14.005017+00:00",
+  "generated_at": "2026-12-17T12:00:03.103744+00:00",
   "pedigree2026": {
     "period": {
       "start": "2026-01-01",
       "end": "2026-12-31",
       "days": 365,
-      "elapsed_days": 350
+      "elapsed_days": 351
     },
     "direct_home": {
       "strict_days": 1,
@@ -679,8 +679,8 @@
       "stretch": 3500
     },
     "volunteers": {
-      "unique": 157,
-      "hours": 2098.5
+      "unique": 158,
+      "hours": 2103.5
     }
   },
   "petco2026": {
@@ -753,14 +753,14 @@
       },
       {
         "month": "2026-12",
-        "total": 27,
-        "cats": 23,
+        "total": 28,
+        "cats": 24,
         "dogs": 4
       }
     ],
     "fosters_2026": {
       "families": 96,
-      "placements": 212
+      "placements": 213
     },
     "monday_tasks": [
       {
@@ -844,8 +844,8 @@
     "monday_error": null
   },
   "adoptions": {
-    "total": 661,
-    "cats": 526,
+    "total": 662,
+    "cats": 527,
     "dogs": 135,
     "by_month": [
       {
@@ -972,21 +972,21 @@
   },
   "foster": {
     "unique_families": 96,
-    "total_placements": 212,
-    "avg_days_per_stay": 7.9,
+    "total_placements": 213,
+    "avg_days_per_stay": 8.2,
     "foster_to_adopt_pct": 11.2
   },
   "volunteers": {
-    "total_hours": 4210.0,
-    "unique_volunteers": 178,
-    "total_shifts": 1776
+    "total_hours": 4215.0,
+    "unique_volunteers": 179,
+    "total_shifts": 1780
   },
   "snapshot": {
-    "cats_at_center": 6,
+    "cats_at_center": 9,
     "dogs_at_center": 0,
     "cats_in_foster": 1,
-    "dogs_in_foster": 1,
-    "total_in_custody": 8
+    "dogs_in_foster": 2,
+    "total_in_custody": 12
   },
   "pedigree": {
     "transport_in": {
@@ -1247,12 +1247,12 @@
       "with_any_outcome": 21
     },
     "local_transfers_in": {
-      "all_time": 296,
+      "all_time": 297,
       "all_time_cats": 245,
-      "all_time_dogs": 51,
-      "cy2026": 206,
+      "all_time_dogs": 52,
+      "cy2026": 207,
       "cy2026_cats": 165,
-      "cy2026_dogs": 41,
+      "cy2026_dogs": 42,
       "by_month": [
         {
           "month": "2025-05",
@@ -1365,7 +1365,7 @@
       ],
       "goal_2026_min": 100
     },
-    "unclassified_transfers_all_time": 57,
+    "unclassified_transfers_all_time": 61,
     "foster_caregivers": {
       "active_2026": 42,
       "one_time_2026": 54,
@@ -1388,10 +1388,10 @@
       "min": 750,
       "max": 1000,
       "closed": false,
-      "actual": 477,
-      "cats": 384,
+      "actual": 478,
+      "cats": 385,
       "dogs": 93,
-      "pct_of_min": 63.6
+      "pct_of_min": 63.7
     }
   }
 }
